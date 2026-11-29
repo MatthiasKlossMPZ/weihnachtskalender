@@ -424,7 +424,7 @@ footer {
         <span class="cat-pill surprise">Überraschung</span>
       </div>
       <div class="stats" id="stats">0 von 24 geöffnet</div>
-      <p style="margin-top:0.75rem; font-size:0.8rem; opacity:0.75;">Testphase: Alle Türchen sind aktuell öffenbar. Ab 1. Dezember nur noch am jeweiligen Tag.</p>
+      <p style="margin-top:0.75rem; font-size:0.8rem; opacity:0.75;">Ab dem 1. Dezember öffnen sich die Türchen jeweils am entsprechenden Tag.</p>
     </aside>
     <div class="calendar-wrap">
       <div class="calendar" id="calendar"></div>
@@ -433,11 +433,13 @@ footer {
 </main>
 
 <footer>
-  <p>Frohe Weihnachten! ✨</p>
+  <p>Frohe Weihnachten! <span id="admin-star" style="cursor:pointer;user-select:none;">✨</span></p>
   <p style="margin-top:0.5rem; font-size:0.75rem;">
     <a href="#" id="impressum-link" style="color:inherit; margin:0 0.5rem;">Impressum</a>
     <a href="#" id="datenschutz-link" style="color:inherit; margin:0 0.5rem;">Datenschutz</a>
-    <a href="#" id="admin-link" style="color:inherit; opacity:0.5; margin:0 0.5rem;">Admin</a>
+  </p>
+  <p style="margin-top:0.75rem; font-size:0.7rem; opacity:0.65; max-width:700px; margin-left:auto; margin-right:auto; line-height:1.4;">
+    <strong>Transparenzhinweis zur Entstehung:</strong> Für die redaktionelle Zusammenführung, Dokumenterstellung, die ergänzende Quellenrecherche und einige Bilder wurde auch generative KI eingesetzt. Die fachliche Prüfung und die Verantwortung für die vorliegende Fassung liegen beim Autor.
   </p>
 </footer>
 
@@ -531,8 +533,8 @@ footer {
       {"day":13,"title":"Vertretungsstunden leicht gemacht","subtitle":"Fobizz und ein Weg zu einfacheren Vorbereitungen","cat":"info","image":"media/tag7.svg","video":"","content":"Wenn kurzfristig Vertretungsstunden anfallen, fehlt oft die Zeit, diese angemessen vorzubereiten. Wie wäre es, wenn man mit Hilfe künstlicher Intelligenz diese Planung in kürzester Zeit bewältigen kann? Bei Fobizz bekommen in dieser Fortbildung die Lehrkräfte gezeigt, wie sie mit to teach auf einfache Art und Weise ihren Unterricht planen lassen können. Dabei lernen sie, wie mit Hilfe der KI Materialien für den sofortigen Einsatz erstellt werden können. ","link":"https://app.fobizz.com/fortbildungen/1175-to-teach-unterrichtsmaterial-erstellen-differenzieren","linkText":"Zum Angebot"},
       {"day":14,"title":"Online-Lerntag bald verpflichtend","subtitle":"ACHTUNG SATIRE!","cat":"info","image":"media/tag14.jpg","video":"","content":"\"Online\" heißt das Zauberwort, \nUnterricht an jedem Ort.\nGanz entspannt und von Zuhause\nklappt der Tag auch ohne Pause. \nDa wünscht sich jeder, jung und alt:\nHoffentlich kommt der nächste bald!","link":"","linkText":""},
       {"day":15,"title":"Das kann ich auch!","subtitle":"Vibe-Coding als Alternative zu teurer Software","cat":"info","image":"media/tag15.jpg","video":"","content":"Mit der KI entstehen neue Möglichkeiten. Während Softwareentwickler Brandon Thomas Nachbauten aus Frust über Abomodelle namhafte Kreativprogramme kostenlos zur zur Verfügung stellt, erstellen sich immer mehr Lehrkräfte mit KI kleine Lernapps für den Unterricht. Und das ist einfacher, als es sich anhört. Hinter dem Namen \"Vibe Coding\" verbirgt sich genau dieser Ansatz, eine Idee der KI zu prompten und sich ein fertiges Programm, eine App oder eine Webseite ausgeben zu lassen. Programmierkenntnisse sind dafür inzwischen nicht mehr notwendig. Die KI zeigt sogar den Weg, Schülerinnen und Schülern diese Mini-Tools zur Verfügung zu stellen. ","link":"https://stash.cat/s/doXX3i5zrZ2zXT","linkText":"Beispiel für einen Prompt"},
-      {"day":16,"title":"Inhalt folgt","subtitle":"","cat":"empty","image":"","video":"","content":"Hier kommt bald etwas Spannendes...","link":"","linkText":""},
-      {"day":17,"title":"Inhalt folgt","subtitle":"","cat":"empty","image":"","video":"","content":"Hier kommt bald etwas Spannendes...","link":"","linkText":""},
+      {"day":16,"title":"Assistenten für alle!","subtitle":"Auf dem Weg zum eigenen KI-Assistenten","cat":"info","image":"media/tag16.jpg","video":"","content":"KI-Assistenten sind spezialisierte digitale Helfer, die Sie genau auf Ihre Bedürfnisse zuschneiden können. Im Gegensatz zu einem allgemeinen Chatbot folgen sie Ihren klaren Vorgaben: Sie kennen Ihren Ton, Ihre Kriterien und (falls gewünscht) Ihre eigenen Materialien.\nDamit sparen Sie Zeit bei wiederkehrenden Aufgaben wie der Unterrichtsvorbereitung, Differenzierung, Feedback oder der Erstellung von Arbeitsblättern – und erhalten konsistentere Ergebnisse.\n\nEine ausführliche, praxisorientierte Anleitung mit Schritt-für-Schritt-Anleitung, Systemprompt-Vorlage und wichtigen Hinweisen finden Sie im PDF-Dokument „KI-Assistenten für den Unterricht erstellen – Eine praktische Anleitung für Lehrkräfte“.\n\nDort erfahren Sie, wie Sie solche Assistenten selbst aufbauen – unabhängig von der konkreten Plattform.","link":"https://stash.cat/s/EkyXtpoLh3FNnd","linkText":"Zur Anleitung"},
+      {"day":17,"title":"Alternative gesucht?","subtitle":"Datenschutzkonformer Chatbot aus Europa","cat":"tool","image":"media/tag17.png","video":"","content":"Lumo (by Proton) ist ein datenschutzorientierter KI-Chatbot des Schweizer Anbieters Proton (bekannt durch Proton Mail und VPN). Chats werden mit Zero-Access-Verschlüsselung gespeichert, sodass selbst Proton keinen Zugriff hat, und weder protokolliert noch zum Training der Modelle verwendet.\nDer Dienst läuft auf europäischen Servern, ist DSGVO-konform und kann im Gast-Modus auch ohne Registrierung genutzt werden. Für Lehrkräfte eignet er sich z. B. zum Erstellen von Unterrichtsmaterial, Zusammenfassen von Texten oder Formulieren von Briefen – ohne dass sensible Schuldaten in US-Clouds landen.\nSeit Version 2.0 unterstützt Lumo zusätzlich Bildanalyse und -generierung sowie optional Websuche. Bei der Verarbeitung personenbezogener Daten von Schülerinnen und Schülern sollte dennoch der Datenschutzbeauftragte der Schule eingebunden werden.","link":"https://lumo.proton.me/","linkText":"Zu Lumo"},
       {"day":18,"title":"Kinder- und Jugendschutz die 12.","subtitle":"Herbsttermin aus der Fobi-Reihe KJMS","cat":"veranstaltung","image":"media/tag18.png","video":"","content":"Der Herbst ist bunt, auch mit all den vielen Veranstaltungen, die es in Mecklenburg-Vorpommern für Beschäftigte im Bildungsbereich gibt. Die Uni Greifswald wird dabei wieder einmal Gastgeber sein, wenn es die nunmehr 5. Veranstaltung für Kinder- und Jugendschutz gibt - mit jeder Menge Workshops, Vorträgen und interessanten Begegnungen. Deshalb gilt schon jetzt: unbedingt Termin merken!\n\n5.10.2027 an der Universität in Greifswald","link":"","linkText":""},
       {"day":19,"title":"BentoPDF","subtitle":"PDF rechtssicher  bearbeiten","cat":"tool","image":"media/tag19.png","video":"","content":"BentoPDF ist ein kostenloses Online-Toolkit mit über 100 Funktionen zum Bearbeiten, Konvertieren, Zusammenfügen, Teilen und Sichern von PDFs. Alle Vorgänge laufen vollständig lokal im Browser, sodass Dateien das Gerät nicht verlassen und keine Anmeldung erforderlich ist. Das Tool eignet sich damit besonders für den schnellen, unkomplizierten und datenschutzfreundlichen Umgang mit PDF-Dokumenten im Alltag.","link":"https://www.bentopdf.com/de","linkText":"Zu BentoPDF"},
       {"day":20,"title":"Der ultimative KI-Weihnachtswunschgenerator","subtitle":"Endlich die Wünsche, die wirklich zählen.","cat":"surprise","image":"","video":"","content":"Die KI hat sich eure heimlichen Dezember-Wünsche angehört und daraus den perfekten Generator gebaut. Hier eine kleine Auswahl aus dem Generator.\n\nDie Wünsche:\n\nBitte generier mir eine Präsentation, die ich nicht halten muss, weil die KI sie schon präsentiert hat – inklusive der Fragen, die danach kommen.\n\nIch wünsche mir ein Tool, das Eltern-Mails in freundliche Sprache übersetzt und mir gleichzeitig erklärt, warum ich sie trotzdem noch beantworten muss.\n\nKI, übernimm bitte meine Vertretungsstunden. Und die der Vertretung der Vertretung. Und die der Vertretung der Vertretung der Vertretung.\n\nEin Button, der alle offenen Fobizz-Impulse auf einmal als „gemacht“ markiert, ohne dass ich sie anschauen muss.\n\nBitte lass den Beamer heute einfach funktionieren. Nur heute. Den Rest des Jahres darf er wieder machen, was er will.\n\nIch wünsche mir eine Fortbildung, die sich selbst besucht und mir danach die Teilnahmebescheinigung schickt.\n\nGenerier mir einen BarCamp-Session-Vorschlag, den ich einreiche und dann doch nicht halte, weil ich „spontan verhindert“ bin.\n\nEin digitales Tool, das erkennt, wann ich eigentlich Feierabend machen sollte – und mich dann trotzdem weiterarbeiten lässt, aber mit schlechtem Gewissen.\n\nMehr Wünsche auf Anfrage.\n\nDie KI arbeitet bereits an Version 2.0 (voraussichtlich verfügbar: nie).\nFrohe Weihnachten und mögen eure Wünsche in Erfüllung gehen – oder zumindest in einem netten Prompt landen.","link":"","linkText":""},
@@ -561,6 +563,7 @@ footer {
     let days = safeGet('adventDays', DEFAULT_DAYS);
     let opened = safeGet('adventOpened', []);
     let testMode = safeGet('adventTest', false);
+    let adminActive = false;
 
     function save() {
       safeSet('adventDays', days);
@@ -569,10 +572,10 @@ footer {
     }
 
     function canOpen(day) {
-      if (testMode) return true;
+      if (testMode || adminActive) return true;
       const now = new Date();
-      // Vor dem 1. Dezember: alle Türchen öffnen (Testphase)
-      if (now.getMonth() < 11) return true;
+      // Ab 1. Dezember: nur am jeweiligen Tag oder später
+      if (now.getMonth() < 11) return false;
       const target = new Date(now.getFullYear(), 11, day);
       return now >= target;
     }
@@ -690,20 +693,30 @@ footer {
       }
     }
 
-    // Admin
-    const adminPanel = document.getElementById('admin-panel');
-    const adminLink = document.getElementById('admin-link');
-    if (adminLink && adminPanel) {
-      adminLink.onclick = (e) => {
-        e.preventDefault();
-        if (confirm('Admin-Bereich öffnen?')) {
+    // Admin via long-press on star (3 seconds)
+    const adminStar = document.getElementById('admin-star');
+    let pressTimer = null;
+    if (adminStar && adminPanel) {
+      const startPress = () => {
+        pressTimer = setTimeout(() => {
+          adminActive = true;
           adminPanel.classList.add('active');
           renderAdminDays();
           const tm = document.getElementById('test-mode');
           if (tm) tm.checked = testMode;
           window.scrollTo(0, document.body.scrollHeight);
-        }
+          renderCalendar();
+          alert('Admin-Bereich freigeschaltet. Alle Türchen sind jetzt öffenbar.');
+        }, 3000);
       };
+      const cancelPress = () => {
+        clearTimeout(pressTimer);
+      };
+      adminStar.addEventListener('mousedown', startPress);
+      adminStar.addEventListener('mouseup', cancelPress);
+      adminStar.addEventListener('mouseleave', cancelPress);
+      adminStar.addEventListener('touchstart', startPress);
+      adminStar.addEventListener('touchend', cancelPress);
     }
 
     function renderAdminDays() {
@@ -908,16 +921,6 @@ footer {
 
     // Init
     renderCalendar();
-
-    // Hidden link via hash
-    if (location.hash === '#admin' || location.search.includes('admin=1')) {
-      if (adminPanel) {
-        adminPanel.classList.add('active');
-        renderAdminDays();
-        const tm = document.getElementById('test-mode');
-        if (tm) tm.checked = testMode;
-      }
-    }
   } catch (err) {
     console.error('Kalender-Fehler:', err);
     document.body.insertAdjacentHTML('beforeend', '<p style="color:red;text-align:center;padding:1rem;">Ein Fehler ist aufgetreten. Bitte Seite neu laden oder Konsole prüfen.</p>');
